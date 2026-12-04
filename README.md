@@ -130,7 +130,7 @@ ERA5 workflows, wave and wind statistics, storm characterization, long-term tren
 
 - [**wind-speed-conversion**](https://github.com/ricbencar/wind-speed-conversion)
   A Python/Tkinter calculator for 10-minute wind return levels, associated peak gusts, exceedance probabilities, and squall scenarios.
-  Language: `Python` · Updated: `2026-07-31`
+  Language: `Python` · Updated: `2026-12-03` · Stars: `1`
 
 - [**era5-wave-wind-data**](https://github.com/ricbencar/era5-wave-wind-data)
   This program downloads wave & wind data from the ERA5 reanalysis model using the Climate Data Store (CDS) API provided by ECMWF.
