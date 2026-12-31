@@ -62,7 +62,7 @@ All repositories are released under the **MIT License** and they are provided **
 ## Repositories
 <!-- REPO-LIST:START -->
 
-Automatically generated from my public GitHub repositories (30 current projects).
+Automatically generated from my public GitHub repositories (31 current projects).
 
 ### Coastal & Maritime Hydraulic Design
 
@@ -207,6 +207,12 @@ Utilities for technical documentation, glossary generation, and engineering data
 - [**multilingual-engineering-glossary**](https://github.com/ricbencar/multilingual-engineering-glossary)
   This tool generates a multilingual engineering glossary and table across up to 30 global languages.
   Language: `Python` · Updated: `2026-04-06`
+
+### Other Projects
+
+- [**tide-levels-calculator**](https://github.com/ricbencar/tide-levels-calculator)
+  Harmonic analysis, astronomical tide prediction and tidal reference levels for Portugal and a global station database.
+  Language: `Rust` · Updated: `2026-12-31`
 
 <!-- REPO-LIST:END -->
 
