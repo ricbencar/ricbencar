@@ -46,13 +46,16 @@ All repositories are released under the **MIT License** and they are provided **
 ## Tools & Technologies
 
 <p>
+  <img src="https://img.shields.io/badge/Rust-8C3B20?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Fortran-734F96?style=flat-square&logo=fortran&logoColor=white" alt="Fortran" />
   <img src="https://img.shields.io/badge/VBA-217346?style=flat-square&logo=microsoft-excel&logoColor=white" alt="VBA" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Android" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white" alt="QGIS" />
   <img src="https://img.shields.io/badge/ECMWF%20%2F%20ERA5-003366?style=flat-square" alt="ECMWF ERA5" />
   <img src="https://img.shields.io/badge/GRIB%20%2F%20CDO-475569?style=flat-square" alt="GRIB and CDO" />
@@ -62,7 +65,7 @@ All repositories are released under the **MIT License** and they are provided **
 ## Repositories
 <!-- REPO-LIST:START -->
 
-Automatically generated from my public GitHub repositories (31 current projects).
+Automatically generated from my public GitHub repositories (30 current projects).
 
 ### Coastal & Maritime Hydraulic Design
 
@@ -70,7 +73,7 @@ Breakwater design, coastal protection, overtopping, and applied maritime hydraul
 
 - [**baycraft-beach-stability**](https://github.com/ricbencar/baycraft-beach-stability)
   Baycraft calculator models parabolic coastal equilibrium planforms on imagery using polynomial regressions of the Hsu and Evans (1989) and Oliveira and Barreiro (2010) models.
-  Language: `Rust` · Updated: `2026-11-16`
+  Language: `Python` · Updated: `2026-11-14`
 
 - [**antifer-cubes-fine-tuning**](https://github.com/ricbencar/antifer-cubes-fine-tuning)
   Vectorial CAD/BIM generator and technical reference for Pita (1986) and Carvalho (2026) concrete Antifer cube geometry, volume normalisation, and IFC/STL/OBJ/DXF export.
@@ -128,13 +131,9 @@ Wave theory, dispersion, nonlinear waves, wave loading, offshore-to-nearshore tr
 
 ERA5 workflows, wave and wind statistics, storm characterization, long-term trends, and probabilistic sea-state analysis.
 
-- [**tide-levels-calculator**](https://github.com/ricbencar/tide-levels-calculator)
-  Harmonic analysis, astronomical tide prediction and tidal reference levels for Portugal and a global station database.
-  Language: `Rust` · Updated: `2026-12-31`
-
 - [**wind-speed-conversion**](https://github.com/ricbencar/wind-speed-conversion)
   A Python/Tkinter calculator for 10-minute wind return levels, associated peak gusts, exceedance probabilities, and squall scenarios.
-  Language: `Python` · Updated: `2026-12-03` · Stars: `1`
+  Language: `Python` · Updated: `2026-07-31`
 
 - [**era5-wave-wind-data**](https://github.com/ricbencar/era5-wave-wind-data)
   This program downloads wave & wind data from the ERA5 reanalysis model using the Climate Data Store (CDS) API provided by ECMWF.
