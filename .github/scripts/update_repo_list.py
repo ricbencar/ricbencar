@@ -62,6 +62,7 @@ CATEGORY_RULES = {
         "climate data",
         "wave-wind",
         "wave wind",
+        "tide",
         "storm",
         "extreme",
         "extreme-value-analysis",
@@ -158,6 +159,7 @@ REPOSITORY_CATEGORIES = {
     "transpose-offshore-to-nearshore": "Wave Mechanics, Transformation & Coastal Processes",
     "wave-forces-on-piles-calculator": "Wave Mechanics, Transformation & Coastal Processes",
 
+    "tide-levels-calculator": "Metocean Data, Extremes & Statistical Analysis",
     "wind-speed-conversion": "Metocean Data, Extremes & Statistical Analysis",
     "era5-wave-wind-data": "Metocean Data, Extremes & Statistical Analysis",
     "galton-board-statistics": "Metocean Data, Extremes & Statistical Analysis",
