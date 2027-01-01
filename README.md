@@ -128,6 +128,10 @@ Wave theory, dispersion, nonlinear waves, wave loading, offshore-to-nearshore tr
 
 ERA5 workflows, wave and wind statistics, storm characterization, long-term trends, and probabilistic sea-state analysis.
 
+- [**tide-levels-calculator**](https://github.com/ricbencar/tide-levels-calculator)
+  Harmonic analysis, astronomical tide prediction and tidal reference levels for Portugal and a global station database.
+  Language: `Rust` · Updated: `2026-12-31`
+
 - [**wind-speed-conversion**](https://github.com/ricbencar/wind-speed-conversion)
   A Python/Tkinter calculator for 10-minute wind return levels, associated peak gusts, exceedance probabilities, and squall scenarios.
   Language: `Python` · Updated: `2026-12-03` · Stars: `1`
@@ -207,12 +211,6 @@ Utilities for technical documentation, glossary generation, and engineering data
 - [**multilingual-engineering-glossary**](https://github.com/ricbencar/multilingual-engineering-glossary)
   This tool generates a multilingual engineering glossary and table across up to 30 global languages.
   Language: `Python` · Updated: `2026-04-06`
-
-### Other Projects
-
-- [**tide-levels-calculator**](https://github.com/ricbencar/tide-levels-calculator)
-  Harmonic analysis, astronomical tide prediction and tidal reference levels for Portugal and a global station database.
-  Language: `Rust` · Updated: `2026-12-31`
 
 <!-- REPO-LIST:END -->
 
