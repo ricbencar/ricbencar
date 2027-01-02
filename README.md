@@ -64,7 +64,7 @@ All repositories are released under the **MIT License** and they are provided **
 ## Repositories
 <!-- REPO-LIST:START -->
 
-Automatically generated from my public GitHub repositories (31 current projects).
+Automatically generated from my public GitHub repositories (32 current projects).
 
 ### Coastal & Maritime Hydraulic Design
 
@@ -177,6 +177,10 @@ Under Keel Clearance (UKC) estimation for shallow, restricted, or canal-type wat
 ### GIS & CAD Processing Utilities
 
 Utilities for conversion of GIS & CAD among reference systems and conversion of CAD drawings into GIS vector datasets.
+
+- [**nrp-bartolomeu_dias-f333**](https://github.com/ricbencar/nrp-bartolomeu_dias-f333)
+  História naval, arquitetura e representação geométrica do NRP Bartolomeu Dias F333.
+  Language: `HTML` · Updated: `2027-01-02`
 
 - [**xyz2dxf-points-to-cad**](https://github.com/ricbencar/xyz2dxf-points-to-cad)
   This program reads 3D points in XYZ format, filters them by a minimum distance, interpolates/extrapolates grid values and writes the output to a DXF file.
